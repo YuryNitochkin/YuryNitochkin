@@ -3,15 +3,9 @@
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/yury-nitochkin/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/>
-  </a>
-  <a href="https://datastudio.google.com/reporting/3590c20a-ec1b-4c0e-8315-dc75928a8195/page/b9RFG">
-    <img src="https://img.shields.io/badge/Live-Dashboard-brightgreen?style=for-the-badge&logo=google&logoColor=white" alt="Live Dashboard"/>
-  </a>
-  <a href="mailto:tersky1992@gmail.com">
-    <img src="https://img.shields.io/badge/Email-tersky1992@gmail.com-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"/>
-  </a>
+  <a href="https://www.linkedin.com/in/yury-nitochkin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://datastudio.google.com/reporting/3590c20a-ec1b-4c0e-8315-dc75928a8195/page/b9RFG"><img src="https://img.shields.io/badge/Live-Dashboard-brightgreen?style=for-the-badge&logo=google&logoColor=white" alt="Live Dashboard"/></a>
+  <a href="mailto:tersky1992@gmail.com"><img src="https://img.shields.io/badge/Email-tersky1992@gmail.com-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"/></a>
 </div>
 
 <br/>
