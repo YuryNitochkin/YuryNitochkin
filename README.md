@@ -18,7 +18,7 @@
 
 ### Overview
 
-Data Engineer with **6 years of experience** in data systems, including **3+ years building high-load analytical data warehouses and ETL/ELT pipelines**.
+Hi there, I am Yury Nitochkin and I am data engineer with **6 years of experience** in data systems, including **3+ years building high-load analytical data warehouses and ETL/ELT pipelines**.
 
 * **Production DWH & Orchestration:** Designing scalable data marts in **ClickHouse** and **PostgreSQL**, query optimization, and end-to-end pipeline orchestration in **Apache Airflow**.
 * **Cloud & Streaming Architecture:** Engineering fault-tolerant CDC, Kappa streaming, and Lakehouse platforms across **GCP** and **AWS** with strict FinOps discipline (\$0/mo serverless & free-tier topologies) and passwordless IAM/OIDC authentication.
